@@ -19,3 +19,6 @@ EOF
 
 systemctl daemon-reload
 systemctl restart docker
+
+docker --version >> /home/ubuntu/docker-setup.log 2>&1
+echo "Docker setup completed" >> /home/ubuntu/docker-setup.log
