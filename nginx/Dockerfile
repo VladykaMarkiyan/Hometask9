@@ -1,10 +1,8 @@
 FROM fedora:latest
 
-RUN dnf -y update && \
-    dnf -y install nginx && \
-    dnf clean all
+RUN dnf -y install nginx && dnf clean all
 
-COPY html/ /usr/share/nginx/html/
+COPY index.html /usr/share/nginx/html/index.html
 
 EXPOSE 80
 

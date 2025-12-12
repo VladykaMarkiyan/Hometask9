@@ -1,8 +1,6 @@
 #!/bin/bash
 
 apt update -y
-apt upgrade -y
-
 apt install -y docker.io
 
 systemctl start docker
@@ -19,6 +17,3 @@ EOF
 
 systemctl daemon-reload
 systemctl restart docker
-
-docker --version >> /home/ubuntu/docker-setup.log 2>&1
-echo "Docker setup completed" >> /home/ubuntu/docker-setup.log
